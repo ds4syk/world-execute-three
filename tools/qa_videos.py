@@ -1,6 +1,6 @@
 """Objective visual QA for the three films: sample 1 fps, flag near-blank/static stretches,
 and build a 3-up comparison sheet of frames at the same song times.
-Usage: /home/syk/miniconda3/bin/python tools/qa_videos.py
+Usage: python tools/qa_videos.py
 """
 from __future__ import annotations
 import subprocess, json, tempfile, sys

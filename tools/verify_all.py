@@ -1,6 +1,6 @@
 """Independently verify the three rendered PVs (no trust in their render_report.json alone).
 
-Usage: /home/syk/miniconda3/bin/python tools/verify_all.py
+Usage: python tools/verify_all.py
 Checks for each version: output files exist; ffmpeg decode; 1280x720, 24 fps, ~211.9 s, H.264 video + AAC audio,
 5086 video frames; hash/size; key frame extraction for manual review; contact sheet/poster dimensions.
 Also checks that no song/lyrics/oversized media were accidentally committed under world-execute-three/.

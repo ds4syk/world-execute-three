@@ -2,7 +2,7 @@
 """Build script for world.execute(me); // terminal dragon (GPT / Codex version).
 
 Usage (always use the conda python):
-    /home/syk/miniconda3/bin/python build.py                 # full film + extras
+    python build.py                 # full film + extras
     ... build.py --video-only                               # just re-render film.mp4
     ... build.py --stills 2.5,12,39.2 --stills-dir work/stills
     ... build.py --poster 165.5
