@@ -1,0 +1,12 @@
+# 版权内容：歌曲、歌词、带文本 timing 不随仓库分发；只保留说明
+input/*
+!input/README.md
+
+# 构建输出与缓存
+out/
+__pycache__/
+*.pyc
+.cache/
+.preview/
+scratch*/
+*_probe/

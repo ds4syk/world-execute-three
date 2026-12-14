@@ -1,0 +1,4 @@
+# versions used for the delivered render (Python 3.14)
+Pillow==13.0.0
+numpy==2.5.4
+imageio-ffmpeg==0.8.2

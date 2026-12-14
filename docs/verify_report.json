@@ -1,0 +1,226 @@
+{
+ "report": {
+  "gpt-codex": {
+   "files": {
+    "film.mp4": {
+     "exists": true,
+     "bytes": 40579481
+    },
+    "poster.png": {
+     "exists": true,
+     "bytes": 623971
+    },
+    "contact_sheet.png": {
+     "exists": true,
+     "bytes": 3057710
+    },
+    "preview_30s.mp4": {
+     "exists": true,
+     "bytes": 6830194
+    },
+    "render_report.json": {
+     "exists": true,
+     "bytes": 2908
+    }
+   },
+   "checks": {
+    "resolution_720p": true,
+    "fps_24": true,
+    "duration_211_9": true,
+    "video_codec_h264": true,
+    "audio_aac": true,
+    "frames_5086": true,
+    "poster.png_size": [
+     1280,
+     720
+    ],
+    "contact_sheet.png_size": [
+     2304,
+     2140
+    ]
+   },
+   "probe": {
+    "duration_s": 211.92000000000002,
+    "video": [
+     "h264 (High) (avc1 / 0x31637661)",
+     "yuv420p(progressive)",
+     "1280",
+     "720",
+     "24"
+    ],
+    "audio": "aac (LC) (mp4a / 0x6134706D)"
+   },
+   "frames_decoded": 5086,
+   "sha256": "8e1e72d95219e1965fc5234c1e380fe90e64c72581a83edb2b8cb90afc70adfa",
+   "render_report_keys": [
+    "audio",
+    "checks",
+    "contact_sheet",
+    "duration_s",
+    "engine",
+    "expected_frames",
+    "fps",
+    "frames",
+    "notes",
+    "poster",
+    "preview_30s",
+    "project",
+    "sha256",
+    "size_bytes",
+    "version",
+    "video"
+   ]
+  },
+  "claude-code": {
+   "files": {
+    "film.mp4": {
+     "exists": true,
+     "bytes": 41752821
+    },
+    "poster.png": {
+     "exists": true,
+     "bytes": 517344
+    },
+    "contact_sheet.png": {
+     "exists": true,
+     "bytes": 2011110
+    },
+    "preview_30s.mp4": {
+     "exists": true,
+     "bytes": 7884855
+    },
+    "render_report.json": {
+     "exists": true,
+     "bytes": 2421
+    }
+   },
+   "checks": {
+    "resolution_720p": true,
+    "fps_24": true,
+    "duration_211_9": true,
+    "video_codec_h264": true,
+    "audio_aac": true,
+    "frames_5086": true,
+    "poster.png_size": [
+     1280,
+     720
+    ],
+    "contact_sheet.png_size": [
+     1536,
+     1414
+    ]
+   },
+   "probe": {
+    "duration_s": 211.92000000000002,
+    "video": [
+     "h264 (High) (avc1 / 0x31637661)",
+     "yuv420p(progressive)",
+     "1280",
+     "720",
+     "24"
+    ],
+    "audio": "aac (LC) (mp4a / 0x6134706D)"
+   },
+   "frames_decoded": 5086,
+   "sha256": "91bac995b591a0e44c3f8b86fa9c04fe34c77524415b8a504bf6b2344073e93b",
+   "render_report_keys": [
+    "audio",
+    "build",
+    "checks",
+    "duration_s",
+    "fps",
+    "frames",
+    "sha256",
+    "size_bytes",
+    "video"
+   ]
+  },
+  "gemini-antigravity": {
+   "files": {
+    "film.mp4": {
+     "exists": true,
+     "bytes": 46105181
+    },
+    "poster.png": {
+     "exists": true,
+     "bytes": 1206946
+    },
+    "contact_sheet.png": {
+     "exists": true,
+     "bytes": 7177828
+    },
+    "preview_30s.mp4": {
+     "exists": true,
+     "bytes": 7911912
+    },
+    "render_report.json": {
+     "exists": true,
+     "bytes": 15546
+    }
+   },
+   "checks": {
+    "resolution_720p": true,
+    "fps_24": true,
+    "duration_211_9": true,
+    "video_codec_h264": true,
+    "audio_aac": true,
+    "frames_5086": true,
+    "poster.png_size": [
+     1280,
+     720
+    ],
+    "contact_sheet.png_size": [
+     2880,
+     2488
+    ]
+   },
+   "probe": {
+    "duration_s": 211.92000000000002,
+    "video": [
+     "h264 (High) (avc1 / 0x31637661)",
+     "yuv420p(progressive)",
+     "1280",
+     "720",
+     "24"
+    ],
+    "audio": "aac (LC) (mp4a / 0x6134706D)"
+   },
+   "frames_decoded": 5086,
+   "sha256": "15a8ac07c7f149bd638036047363ffcbb70c15a6096f10a355e010970747f93f",
+   "render_report_keys": [
+    "audio",
+    "audio_stream_line",
+    "checks",
+    "container_duration_s",
+    "duration_s",
+    "encode",
+    "fps",
+    "frames",
+    "frames_decoded",
+    "generated_at",
+    "lyrics",
+    "outputs",
+    "poster",
+    "preview",
+    "project",
+    "revision",
+    "self_review",
+    "sha256",
+    "size_bytes",
+    "size_mib",
+    "title",
+    "tooling",
+    "version",
+    "video",
+    "video_stream_line",
+    "web_media"
+   ]
+  },
+  "_repo": {
+   "tracked_files": 111,
+   "forbidden_input_or_audio": [],
+   "tracked_files_over_15MB": []
+  }
+ },
+ "problems": []
+}

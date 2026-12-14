@@ -1,0 +1,8 @@
+cache/
+scratch*/
+out/test_*
+out/render.log
+__pycache__/
+*.pyc
+out/review/
+out/symbol_test*.png

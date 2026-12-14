@@ -1,0 +1,54 @@
+{
+ "gpt-codex": {
+  "sampled": 212,
+  "near_blank": [],
+  "static_runs_ge6s": [],
+  "std_min": 9.7,
+  "std_median": 45.5,
+  "mean_range": [
+   7.5,
+   58.9
+  ]
+ },
+ "claude-code": {
+  "sampled": 212,
+  "near_blank": [],
+  "static_runs_ge6s": [],
+  "std_min": 18.4,
+  "std_median": 45.8,
+  "mean_range": [
+   92.2,
+   212.9
+  ]
+ },
+ "gemini-antigravity": {
+  "sampled": 212,
+  "near_blank": [
+   {
+    "t": 0,
+    "mean": 0.4,
+    "std": 6.3,
+    "diff": 99.0
+   },
+   {
+    "t": 1,
+    "mean": 2.1,
+    "std": 15.4,
+    "diff": 1.77
+   },
+   {
+    "t": 2,
+    "mean": 3.9,
+    "std": 18.4,
+    "diff": 2.62
+   }
+  ],
+  "static_runs_ge6s": [],
+  "std_min": 6.3,
+  "std_median": 40.8,
+  "mean_range": [
+   0.4,
+   77.6
+  ]
+ }
+}

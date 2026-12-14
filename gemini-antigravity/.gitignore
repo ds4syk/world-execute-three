@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.cache/
+.preview/
+out/ffmpeg_encode.log
+out/render.log

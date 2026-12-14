@@ -1,0 +1,15 @@
+{
+  "title": "Mili - world.execute(me);",
+  "sha256": "e9a2024ec4bb7e047dfa279152c7fcb99fa4541317a484e2454f10d8d9453443",
+  "duration_s": 211.78,
+  "codec": "mp3",
+  "bit_rate": 320000,
+  "sample_rate": 44100,
+  "channels": 2,
+  "aligned_to_reference_timing": true,
+  "alignment_trim_s": 0.12449,
+  "source_archive_sha256": "ff9ec37e2c4066ec26fa47b9e5dc3ef23fdd1a4d42b9d5d36ebc36acbe55cfed",
+  "source_archive": "Galen563/world.execute-me : Mili - world.execute (me) ;.mp3",
+  "reference_timed_file_sha256": "79c4e53663c7966b7160bff19326e614658485d4ce0199ff82715ea9d0a418fc",
+  "note": "The audio itself is not redistributed. The archive copy had a constant 124.49 ms leading offset vs the reference film's timing; it was trimmed to align. Verified against the reference film's audio_features.json (corr 1.000, lag 0) and the Bilibili BV1xCai6aE9g audio (0.0 ms)."
+}
