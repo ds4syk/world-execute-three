@@ -39,6 +39,7 @@
 当前 Release 资产是 **v2.1 成片**（1280×720 / 24 fps / 约 211.9 s，H.264 + AAC，含原曲；2026-12-14 按用户反馈重做分镜，并再做 v2.1 图片修订后重渲）。成片、海报与 contact sheet 已发布在 [Releases · world-execute-three-2026-12-14](https://github.com/ds4syk/world-execute-three/releases/tag/world-execute-three-2026-12-14)，静态预览在 `docs/stills/`（仓库不提交 MP4，避免大文件；源码可一键重渲）。
 
 - 3-up 同刻对比片段（147.8–167.8 s）：[showcase-execution-3up.mp4](https://github.com/ds4syk/world-execute-three/releases/download/world-execute-three-2026-12-14/showcase-execution-3up.mp4)
+- 茄子/番茄/虎斑猫/神段 3-up 对比（73.8–88.5 s）：[showcase-objects-3up.mp4](https://github.com/ds4syk/world-execute-three/releases/download/world-execute-three-2026-12-14/showcase-objects-3up.mp4)
 - 一页可视化：[one-page-visual.png](https://github.com/ds4syk/world-execute-three/releases/download/world-execute-three-2026-12-14/one-page-visual.png)（仓库内：[docs/visuals/2026-12-14-world-execute-three.png](docs/visuals/2026-12-14-world-execute-three.png)）
 
 
